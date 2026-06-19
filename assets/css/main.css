@@ -1,0 +1,77 @@
+ body {
+     margin: 20px;
+     padding: 20px;
+
+    }
+
+   h1 {
+     font-size: 3.0rem;
+     font-weight: 40px; 
+   }
+
+
+
+    .center-middle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 50vh;
+    }
+
+    .search.container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-top: 60px;
+      text-align: center;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .search.box {
+      width: 100%;
+      max-width: 500%;
+    }
+
+    .search.box .form-control {
+      width: 150%;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      margin-left: 0.5rem;
+    }
+
+    .container-fluid .nav-link,
+    .container-fluid .navbar-brand {
+      font-size: 0.85rem;
+    }
+
+    .bottom-nav {
+      background-color: #f5f5f5;
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+    }
+
+    .bottom-nav .navbar-nav {
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .bottom-nav .nav-link {
+      background-color: #e9ecef;
+      border-radius: 999px;
+      color: #201c1c;
+      margin: 0 0.25rem;
+      padding: 0.45rem 0.9rem;
+    }
+
+    .bottom-nav .nav-link:hover {
+      background-color: #d4d4d4;
+      color: #000000;
+    }
+
+    
